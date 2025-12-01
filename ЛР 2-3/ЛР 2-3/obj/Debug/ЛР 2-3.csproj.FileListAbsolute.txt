@@ -1,0 +1,7 @@
+C:\Users\andre\OneDrive\Рабочий стол\Lab-2 OOP\ЛР 2-3\ЛР 2-3\obj\Debug\ЛР 2-3.csproj.AssemblyReference.cache
+C:\Users\andre\OneDrive\Рабочий стол\Lab-2 OOP\ЛР 2-3\ЛР 2-3\obj\Debug\ЛР 2-3.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Рабочий стол\Lab-2 OOP\ЛР 2-3\ЛР 2-3\bin\Debug\ЛР 2-3.exe.config
+C:\Users\andre\OneDrive\Рабочий стол\Lab-2 OOP\ЛР 2-3\ЛР 2-3\bin\Debug\ЛР 2-3.exe
+C:\Users\andre\OneDrive\Рабочий стол\Lab-2 OOP\ЛР 2-3\ЛР 2-3\bin\Debug\ЛР 2-3.pdb
+C:\Users\andre\OneDrive\Рабочий стол\Lab-2 OOP\ЛР 2-3\ЛР 2-3\obj\Debug\ЛР 2-3.exe
+C:\Users\andre\OneDrive\Рабочий стол\Lab-2 OOP\ЛР 2-3\ЛР 2-3\obj\Debug\ЛР 2-3.pdb
